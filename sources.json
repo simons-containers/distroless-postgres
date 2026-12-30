@@ -49,7 +49,7 @@
     }
   },
   "liburing": {
-    "version": "2.15",
+    "version": "2.16",
     "purl": "pkg:generic/liburing",
     "source": {
       "url_pattern": "https://github.com/axboe/liburing/archive/refs/tags/liburing-{version}.tar.gz"
